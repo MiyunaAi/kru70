@@ -1,5 +1,5 @@
 // เก็บหน้าเว็บไว้ในเครื่อง เปิดได้แม้ไม่มีเน็ต (ดึงเวอร์ชันใหม่ก่อนเสมอถ้าออนไลน์)
-const C='kru70-v1';
+const C='kru70-v3';
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['./','./index.html','./manifest.webmanifest','./icon.svg']).catch(()=>{})));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{
