@@ -1625,7 +1625,7 @@ function whyH(q){const e=String(q.e||'').trim();return `<div class="why"><div cl
 // theme toggle
 $('#theme').onclick=toggleTheme;
 {let t0=null;try{t0=localStorage.getItem('kru70-theme')}catch(e){}setTheme(t0==='light'?'light':'dark')}
-window.__kru={reload(){load();const v=(location.hash||'#home').slice(1).split('-')[0];if(v!=='quiz')nav()}};window.__G=GENS;nav();
+window.__kru={reload(){load();const v=(location.hash||'#home').slice(1).split('-')[0];if(v!=='quiz'&&v!=='vocab')nav()}};window.__G=GENS;nav();
 })();
 </script>
 <script>window.KRU_SYNC={"url": "https://qdmmajllzddhtvvuzllo.supabase.co", "key": "sb_publishable_NsSKxPw3vMFSTKnETMbOJQ_q3ZwMRWH"};</script>
